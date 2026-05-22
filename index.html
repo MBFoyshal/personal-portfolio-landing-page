@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foy ShaL | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Foy ShaL home">
+        <span>FS</span>
+        <strong>Foy ShaL</strong>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Available for freelance and collaboration</p>
+          <h1>Building clean digital experiences with focus, clarity, and craft.</h1>
+          <p class="hero-text">
+            I help teams and founders turn ideas into polished websites, dashboards, and
+            brand-friendly product experiences that are easy to use and ready to grow.
+          </p>
+          <div class="hero-actions" aria-label="Portfolio actions">
+            <a class="button primary" href="#work">View Work</a>
+            <a class="button secondary" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-media" aria-label="Portfolio workspace visual">
+          <img src="assets/portfolio-hero.png" alt="Modern portfolio workspace with laptop and notebook" />
+          <div class="profile-badge">
+            <span>Profile</span>
+            <strong>Designer + Developer</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>A practical creative partner for the full build.</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I work across interface design, responsive frontend development, content structure,
+            and launch-ready polish. My style is simple: understand the goal, shape the experience,
+            then build something useful enough to keep.
+          </p>
+          <div class="stats" aria-label="Profile highlights">
+            <div>
+              <strong>25+</strong>
+              <span>Projects shaped</span>
+            </div>
+            <div>
+              <strong>4</strong>
+              <span>Core service areas</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Responsive builds</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Recent project directions.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span>01</span>
+            <h3>Personal Brand Site</h3>
+            <p>A fast portfolio system with strong first-screen positioning and clear contact paths.</p>
+          </article>
+          <article class="project-card">
+            <span>02</span>
+            <h3>Business Landing Page</h3>
+            <p>Conversion-focused sections, trust signals, and concise service storytelling.</p>
+          </article>
+          <article class="project-card">
+            <span>03</span>
+            <h3>Dashboard Interface</h3>
+            <p>Clean layouts for scanning metrics, actions, and customer-facing information.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>What I can help with.</h2>
+        </div>
+        <div class="skill-list">
+          <div>
+            <h3>Web Design</h3>
+            <p>Landing pages, portfolios, layout systems, and visual direction.</p>
+          </div>
+          <div>
+            <h3>Frontend Build</h3>
+            <p>Responsive HTML, CSS, JavaScript, and polished browser behavior.</p>
+          </div>
+          <div>
+            <h3>Content Structure</h3>
+            <p>Clear messaging, section flow, and calls to action that make sense.</p>
+          </div>
+          <div>
+            <h3>Launch Polish</h3>
+            <p>Mobile checks, accessibility basics, performance, and final presentation.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Have a project or profile update in mind?</h2>
+          <p>
+            Send the details and I will help shape the next version. Replace these links with your
+            email, social profiles, or resume when you are ready.
+          </p>
+        </div>
+        <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell me about your project"></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Foy ShaL. All rights reserved.</p>
+      <div>
+        <a href="mailto:hello@example.com">Email</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
